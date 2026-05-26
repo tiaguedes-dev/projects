@@ -257,13 +257,19 @@ img {
 
 .stake-logo {
     display: block;
-    width: 80px;
-    color: var(--text-white);
     transition: var(--transition-fast);
 }
 
-.stake-logo:hover {
-    color: var(--accent-cyan);
+.stake-logo-img {
+    display: block;
+    width: 95px;
+    height: auto;
+    transition: var(--transition-fast);
+}
+
+.stake-logo:hover .stake-logo-img {
+    opacity: 0.9;
+    filter: drop-shadow(0 0 6px var(--accent-cyan));
 }
 
 .logo-divider {
@@ -1128,10 +1134,16 @@ img {
     max-width: 500px;
 }
 
-.stake-logo-footer {
-    width: 90px;
-    color: var(--text-white);
+.stake-logo-footer-img {
+    display: block;
+    width: 110px;
+    height: auto;
     margin-bottom: 20px;
+    transition: var(--transition-fast);
+}
+
+.stake-logo-footer-img:hover {
+    filter: drop-shadow(0 0 6px var(--accent-cyan));
 }
 
 .footer-desc {
